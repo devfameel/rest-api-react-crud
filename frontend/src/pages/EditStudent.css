@@ -1,0 +1,136 @@
+
+
+.edit-container {
+  max-width: 760px;
+  margin: 36px auto;
+  padding: 28px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(12, 20, 30, 0.08);
+  font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #0f1724;
+}
+
+.edit-title {
+  margin: 0 0 20px 0;
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+  color: #0b1220;
+}
+
+
+.edit-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #263242;
+}
+
+.edit-form input[type="text"],
+.edit-form select {
+  height: 44px;
+  padding: 8px 12px;
+  font-size: 0.95rem;
+  border: 1px solid #d6dde6;
+  border-radius: 8px;
+  background: #fbfdff;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  box-sizing: border-box;
+}
+
+.edit-form input[type="text"]::placeholder {
+  color: #97a6b3;
+}
+
+.edit-form input[type="text"]:focus,
+.edit-form select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 4px 18px rgba(59, 130, 246, 0.12);
+}
+
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+
+.btn-group button {
+  min-width: 140px;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.08s ease, box-shadow 0.08s ease, opacity 0.12s ease;
+  box-shadow: 0 6px 18px rgba(12, 20, 30, 0.06);
+}
+
+.save-btn {
+  background: linear-gradient(180deg, #2563eb 0%, #1e40af 100%);
+  color: #ffffff;
+}
+
+.save-btn:hover { transform: translateY(-2px); }
+.save-btn:active { transform: translateY(0); opacity: 0.96; }
+
+
+.cancel-btn {
+  background: transparent;
+  color: #334155;
+  border: 1px solid #e6eef8;
+  box-shadow: none;
+}
+
+.cancel-btn:hover {
+  background: #f8fafc;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 520px) {
+  .edit-container {
+    margin: 18px;
+    padding: 18px;
+    border-radius: 10px;
+  }
+
+  .btn-group {
+    flex-direction: column-reverse;
+    gap: 8px;
+    align-items: stretch;
+  }
+
+  .btn-group button {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+.edit-form input[required]:invalid,
+.edit-form select[required]:invalid {
+  box-shadow: none;
+}
+
+
+.form-help {
+  font-size: 0.82rem;
+  color: #6b7280;
+  margin-top: 6px;
+}

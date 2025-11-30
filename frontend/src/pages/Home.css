@@ -1,0 +1,105 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Full background blur */
+.home-container {
+  background: url("https://images.unsplash.com/photo-1486308510493-aa64833637b1?q=80&w=1400") center/cover no-repeat;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* overlay dark glass */
+.home-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  backdrop-filter: blur(8px);
+  background: rgba(0,0,0,0.25);
+}
+
+
+
+
+
+
+/* HERO SECTION */
+.hero-area {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  color: #fff;
+
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tag {
+  background: #fff;
+  color: #000;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-size: 46px;
+  font-weight: 700;
+}
+
+.title span {
+  color: #ff6a00;
+}
+
+.subtitle {
+  margin: 14px auto 30px;
+  line-height: 1.5;
+  font-size: 16px;
+  color: #ddd;
+  max-width: 78%;
+}
+
+.action-main {
+  background: #ff6a00;
+  border: none;
+  padding: 14px 28px;
+  font-size: 17px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 50px;
+}
+
+/* CARD SECTION */
+.card-section {
+  position: relative;
+  z-index: 10;
+  width: 80%;
+  margin: 20px auto;
+  display: flex;
+  gap: 26px;
+  justify-content: center;
+}
+
+.card {
+  width: 250px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 26px;
+  text-align: center;
+  transition: 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+}
+
+.icon {
+  font-size: 38px;
+  color: #ff6a00;
+  margin-bottom: 10px;
+}

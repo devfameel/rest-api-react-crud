@@ -1,0 +1,115 @@
+
+.manage-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: Inter, Arial, sans-serif;
+}
+
+
+.add-btn {
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 16px;
+  transition: 0.2s;
+}
+
+.add-btn:hover {
+  background: #1e4bb5;
+  transform: translateY(-1px);
+}
+
+
+.table-wrapper {
+  overflow-x: auto; 
+  border-radius: 8px;
+  border: 1px solid #e3e7ec;
+}
+
+
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+
+.students-table thead {
+  background: #f1f4f9;
+}
+
+.students-table th {
+  text-align: left;
+  padding: 12px;
+  font-weight: 600;
+  border-bottom: 1px solid #d9dde3;
+}
+
+
+.students-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #eef1f6;
+}
+
+.students-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+
+.action-cell {
+  display: flex;
+  gap: 8px;
+}
+
+
+.edit-btn,
+.delete-btn {
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  border: none;
+  transition: 0.18s;
+}
+
+
+.edit-btn {
+  background: #10b981;
+  color: #fff;
+}
+.edit-btn:hover {
+  background: #0a9465;
+}
+
+
+.delete-btn {
+  background: #dc2626; 
+  color: #fff;
+}
+.delete-btn:hover {
+  background: #b51f1f;
+}
+
+@media (max-width: 600px) {
+  .students-table th,
+  .students-table td {
+    font-size: 12.5px;
+    padding: 7px;
+  }
+
+  .action-cell {
+    flex-direction: column;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
